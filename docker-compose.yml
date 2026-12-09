@@ -1,0 +1,11 @@
+services:
+  saferoute:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - saferoute-data:/app/data-db
+    environment:
+      - DATABASE_URL=sqlite:////app/data-db/saferoute.db
+volumes:
+  saferoute-data:
