@@ -1,0 +1,200 @@
+{
+ "info": {
+  "description": "Cloud Forge AI Hackathon '26 \u2014 SafeRoute API examples. Set baseUrl to where the server runs (default http://localhost:8000).",
+  "name": "SafeRoute \u2014 Emergency Route Intelligence Engine",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "item": [
+  {
+   "name": "Health",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/health"
+   }
+  },
+  {
+   "name": "Get network (nodes + roads)",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/network"
+   }
+  },
+  {
+   "name": "Reset + reseed sample network",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/network/seed"
+   }
+  },
+  {
+   "name": "Calculate route (Dijkstra, FASTEST)",
+   "request": {
+    "body": {
+     "mode": "raw",
+     "raw": "{\"origin\": \"uet\", \"destination\": \"dha5\", \"priority\": \"FASTEST\"}"
+    },
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "method": "POST",
+    "url": "{{baseUrl}}/route"
+   }
+  },
+  {
+   "name": "Calculate route (A*, SAFEST)",
+   "request": {
+    "body": {
+     "mode": "raw",
+     "raw": "{\"origin\": \"uet\", \"destination\": \"dha5\", \"priority\": \"SAFEST\"}"
+    },
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "method": "POST",
+    "url": "{{baseUrl}}/route?algorithm=astar"
+   }
+  },
+  {
+   "name": "Report incident (road closure)",
+   "request": {
+    "body": {
+     "mode": "raw",
+     "raw": "{\"road_id\": 1, \"type\": \"ROAD_CLOSURE\", \"severity\": 5, \"description\": \"road blocked\"}"
+    },
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "method": "POST",
+    "url": "{{baseUrl}}/incidents"
+   }
+  },
+  {
+   "name": "List incidents (active closures)",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/incidents?status=ACTIVE&type=ROAD_CLOSURE"
+   }
+  },
+  {
+   "name": "Resolve incident 1",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/incidents/1/resolve"
+   }
+  },
+  {
+   "name": "Subscribe a route watch",
+   "request": {
+    "body": {
+     "mode": "raw",
+     "raw": "{\"origin\": \"uet\", \"destination\": \"dha5\", \"priority\": \"FASTEST\"}"
+    },
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "method": "POST",
+    "url": "{{baseUrl}}/route/subscribe"
+   }
+  },
+  {
+   "name": "Read watch 1 (route_changed + reason)",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/route/watches/1"
+   }
+  },
+  {
+   "name": "Get penalties config",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/config/penalties"
+   }
+  },
+  {
+   "name": "Update penalties (ACCIDENT sev3 -> 0.8)",
+   "request": {
+    "body": {
+     "mode": "raw",
+     "raw": "{\"penalties\": {\"ACCIDENT\": {\"3\": 0.8}}}"
+    },
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "method": "PUT",
+    "url": "{{baseUrl}}/config/penalties"
+   }
+  },
+  {
+   "name": "Update incident 1 (PATCH severity)",
+   "request": {
+    "method": "PATCH",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"severity\": 4}"
+    },
+    "url": "{{baseUrl}}/incidents/1"
+   }
+  },
+  {
+   "name": "Add a node",
+   "request": {
+    "method": "POST",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"id\": \"wapda_town\", \"name\": \"Wapda Town\", \"lat\": 31.4310, \"lng\": 74.2710}"
+    },
+    "url": "{{baseUrl}}/network/nodes"
+   }
+  },
+  {
+   "name": "Add a road",
+   "request": {
+    "method": "POST",
+    "header": [
+     {
+      "key": "Content-Type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"from\": \"johar_town\", \"to\": \"wapda_town\", \"distance_km\": 4.2, \"speed_limit\": 40}"
+    },
+    "url": "{{baseUrl}}/network/roads"
+   }
+  }
+ ],
+ "variable": [
+  {
+   "key": "baseUrl",
+   "value": "http://localhost:8000"
+  }
+ ]
+}
