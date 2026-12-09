@@ -1,0 +1,471 @@
+{
+ "nodes": [
+  {
+   "id": "uet",
+   "name": "UET Lahore",
+   "lat": 31.5799,
+   "lng": 74.3547
+  },
+  {
+   "id": "mall_road",
+   "name": "Mall Road",
+   "lat": 31.56,
+   "lng": 74.328
+  },
+  {
+   "id": "anarkali",
+   "name": "Anarkali",
+   "lat": 31.568,
+   "lng": 74.313
+  },
+  {
+   "id": "data_darbar",
+   "name": "Data Darbar",
+   "lat": 31.5805,
+   "lng": 74.3095
+  },
+  {
+   "id": "gulberg",
+   "name": "Gulberg",
+   "lat": 31.51,
+   "lng": 74.352
+  },
+  {
+   "id": "liberty",
+   "name": "Liberty Market",
+   "lat": 31.5035,
+   "lng": 74.348
+  },
+  {
+   "id": "kalma_chowk",
+   "name": "Kalma Chowk",
+   "lat": 31.505,
+   "lng": 74.332
+  },
+  {
+   "id": "model_town",
+   "name": "Model Town",
+   "lat": 31.483,
+   "lng": 74.327
+  },
+  {
+   "id": "johar_town",
+   "name": "Johar Town",
+   "lat": 31.469,
+   "lng": 74.273
+  },
+  {
+   "id": "township",
+   "name": "Township",
+   "lat": 31.455,
+   "lng": 74.31
+  },
+  {
+   "id": "dha5",
+   "name": "DHA Phase 5",
+   "lat": 31.475,
+   "lng": 74.415
+  },
+  {
+   "id": "dha1",
+   "name": "DHA Phase 1",
+   "lat": 31.495,
+   "lng": 74.39
+  },
+  {
+   "id": "cantt",
+   "name": "Lahore Cantt",
+   "lat": 31.525,
+   "lng": 74.395
+  },
+  {
+   "id": "airport",
+   "name": "Airport",
+   "lat": 31.5215,
+   "lng": 74.403
+  },
+  {
+   "id": "jail_road",
+   "name": "Jail Road",
+   "lat": 31.542,
+   "lng": 74.337
+  },
+  {
+   "id": "shadman",
+   "name": "Shadman",
+   "lat": 31.538,
+   "lng": 74.33
+  },
+  {
+   "id": "ichhra",
+   "name": "Ichhra",
+   "lat": 31.533,
+   "lng": 74.318
+  },
+  {
+   "id": "samanabad",
+   "name": "Samanabad",
+   "lat": 31.536,
+   "lng": 74.295
+  },
+  {
+   "id": "multan_road",
+   "name": "Multan Road",
+   "lat": 31.545,
+   "lng": 74.275
+  },
+  {
+   "id": "thokar",
+   "name": "Thokar Niaz Beg",
+   "lat": 31.47,
+   "lng": 74.24
+  },
+  {
+   "id": "raiwind_road",
+   "name": "Raiwind Road",
+   "lat": 31.44,
+   "lng": 74.26
+  },
+  {
+   "id": "ferozepur_road",
+   "name": "Ferozepur Road",
+   "lat": 31.495,
+   "lng": 74.31
+  },
+  {
+   "id": "gaddafi",
+   "name": "Gaddafi Stadium",
+   "lat": 31.5025,
+   "lng": 74.335
+  },
+  {
+   "id": "gt_road",
+   "name": "GT Road (Shahdara)",
+   "lat": 31.625,
+   "lng": 74.29
+  },
+  {
+   "id": "valencia",
+   "name": "Valencia Town",
+   "lat": 31.415,
+   "lng": 74.255
+  }
+ ],
+ "roads": [
+  {
+   "from": "uet",
+   "to": "jail_road",
+   "distance_km": 5.9,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "uet",
+   "to": "gt_road",
+   "distance_km": 10.29,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "uet",
+   "to": "mall_road",
+   "distance_km": 4.37,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "mall_road",
+   "to": "jail_road",
+   "distance_km": 2.83,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "mall_road",
+   "to": "anarkali",
+   "distance_km": 2.18,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "mall_road",
+   "to": "shadman",
+   "distance_km": 3.19,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "anarkali",
+   "to": "data_darbar",
+   "distance_km": 1.86,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "anarkali",
+   "to": "ichhra",
+   "distance_km": 5.1,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "data_darbar",
+   "to": "gt_road",
+   "distance_km": 6.87,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "data_darbar",
+   "to": "multan_road",
+   "distance_km": 6.66,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "jail_road",
+   "to": "shadman",
+   "distance_km": 1.04,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "jail_road",
+   "to": "gulberg",
+   "distance_km": 4.98,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "jail_road",
+   "to": "cantt",
+   "distance_km": 7.56,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "shadman",
+   "to": "ichhra",
+   "distance_km": 1.65,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "shadman",
+   "to": "gulberg",
+   "distance_km": 4.87,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "ichhra",
+   "to": "samanabad",
+   "distance_km": 2.87,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "ichhra",
+   "to": "ferozepur_road",
+   "distance_km": 5.58,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "samanabad",
+   "to": "multan_road",
+   "distance_km": 2.79,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "samanabad",
+   "to": "ferozepur_road",
+   "distance_km": 6.21,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "multan_road",
+   "to": "thokar",
+   "distance_km": 11.67,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "gulberg",
+   "to": "liberty",
+   "distance_km": 1.06,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "gulberg",
+   "to": "kalma_chowk",
+   "distance_km": 2.57,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "gulberg",
+   "to": "cantt",
+   "distance_km": 5.73,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "liberty",
+   "to": "kalma_chowk",
+   "distance_km": 1.98,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "liberty",
+   "to": "dha1",
+   "distance_km": 5.32,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "kalma_chowk",
+   "to": "gaddafi",
+   "distance_km": 0.52,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "kalma_chowk",
+   "to": "model_town",
+   "distance_km": 3.24,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "kalma_chowk",
+   "to": "ferozepur_road",
+   "distance_km": 3.07,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "gaddafi",
+   "to": "ferozepur_road",
+   "distance_km": 3.27,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "model_town",
+   "to": "ferozepur_road",
+   "distance_km": 2.72,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "model_town",
+   "to": "township",
+   "distance_km": 4.56,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "model_town",
+   "to": "johar_town",
+   "distance_km": 6.96,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "ferozepur_road",
+   "to": "township",
+   "distance_km": 5.78,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "township",
+   "to": "johar_town",
+   "distance_km": 4.99,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "township",
+   "to": "valencia",
+   "distance_km": 8.91,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "johar_town",
+   "to": "thokar",
+   "distance_km": 4.07,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "johar_town",
+   "to": "raiwind_road",
+   "distance_km": 4.49,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "thokar",
+   "to": "raiwind_road",
+   "distance_km": 4.99,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "raiwind_road",
+   "to": "valencia",
+   "distance_km": 3.67,
+   "speed_limit": 50,
+   "bidirectional": true
+  },
+  {
+   "from": "cantt",
+   "to": "airport",
+   "distance_km": 1.11,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "cantt",
+   "to": "dha1",
+   "distance_km": 4.38,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "dha1",
+   "to": "dha5",
+   "distance_km": 4.23,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "dha1",
+   "to": "airport",
+   "distance_km": 4.15,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "dha5",
+   "to": "airport",
+   "distance_km": 6.88,
+   "speed_limit": 40,
+   "bidirectional": true
+  },
+  {
+   "from": "gulberg",
+   "to": "dha1",
+   "distance_km": 5.16,
+   "speed_limit": 40,
+   "bidirectional": true
+  }
+ ]
+}
